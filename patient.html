@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Patient Mode — AI Memory Care</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="patient-mode">
+  <div class="patient-app">
+    <div class="patient-top">
+      <button onclick="location.href='dashboard.html'" class="btn">Exit</button>
+      <div class="patient-controls">
+        <button id="voiceBtn" class="btn">🔊 Voice</button>
+        <button id="pauseSlides" class="btn">Pause</button>
+      </div>
+    </div>
+
+    <div class="patient-stage">
+      <button id="prevBtn" class="nav big">◀</button>
+      <div class="slide">
+        <img id="patientPhoto" src="" alt="family photo">
+        <div id="patientCaption" class="caption"></div>
+      </div>
+      <button id="nextBtn" class="nav big">▶</button>
+    </div>
+
+    <div id="medReminder" class="reminder hidden"></div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

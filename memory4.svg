@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="350" viewBox="0 0 500 350">
+  <rect width="100%" height="100%" fill="#fff"/>
+  <rect x="20" y="20" width="460" height="310" rx="12" fill="#eef6ff" stroke="#dbeafe"/>
+  <text x="250" y="180" text-anchor="middle" font-size="26" fill="#123e66">Memory 4</text>
+</svg>

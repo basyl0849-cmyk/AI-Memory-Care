@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Family Members — AI Memory Care</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="app layout">
+    <aside class="sidebar">
+      <div class="brand">AI Memory Care</div>
+      <nav>
+        <a href="dashboard.html"><i class="fa-solid fa-chart-simple"></i> Dashboard</a>
+        <a href="family.html" class="active"><i class="fa-solid fa-users"></i> Family</a>
+        <a href="memories.html"><i class="fa-solid fa-photo-film"></i> Memories</a>
+        <a href="medications.html"><i class="fa-solid fa-pills"></i> Medications</a>
+        <a href="patient.html"><i class="fa-solid fa-heart"></i> Patient Mode</a>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="main-header">
+        <h1>Family Members</h1>
+        <div class="header-actions">
+          <button id="addMemberBtn" class="btn primary">Add Member</button>
+        </div>
+      </header>
+
+      <section class="section">
+        <div id="membersGrid" class="cards grid-cards"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Add Member Modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <h3 id="modalTitle">Add Family Member</h3>
+      <form id="memberForm">
+        <label>Name<input required id="memberName" type="text"></label>
+        <label>Relationship
+          <select id="memberRelation">
+            <option>Son</option>
+            <option>Daughter</option>
+            <option>Spouse</option>
+            <option>Sibling</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label>Voice message (text)
+          <input id="memberVoice" type="text" placeholder="short message">
+        </label>
+        <label>Photo
+          <input id="memberPhoto" type="file" accept="image/*">
+        </label>
+        <div class="preview"><img id="photoPreview" src="" alt="preview"></div>
+        <div class="modal-actions">
+          <button type="button" id="cancelModal" class="btn">Cancel</button>
+          <button type="submit" class="btn primary">Save</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

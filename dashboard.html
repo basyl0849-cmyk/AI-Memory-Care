@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Caregiver Dashboard — AI Memory Care</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="app layout">
+    <aside class="sidebar">
+      <div class="brand">AI Memory Care</div>
+      <nav>
+        <a href="dashboard.html" class="active"><i class="fa-solid fa-chart-simple"></i> Dashboard</a>
+        <a href="family.html"><i class="fa-solid fa-users"></i> Family</a>
+        <a href="memories.html"><i class="fa-solid fa-photo-film"></i> Memories</a>
+        <a href="medications.html"><i class="fa-solid fa-pills"></i> Medications</a>
+        <a href="patient.html"><i class="fa-solid fa-heart"></i> Patient Mode</a>
+      </nav>
+      <div class="sidebar-footer">
+        <button id="rtlToggleSide" class="btn small">عربى</button>
+        <button id="darkToggleSide" class="btn small">🌙</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="main-header">
+        <h1>Caregiver Dashboard</h1>
+        <div class="header-actions">
+          <button id="startDemo2" class="btn">Reload Demo Data</button>
+        </div>
+      </header>
+
+      <section class="grid">
+        <div class="card info">
+          <h3>Patient</h3>
+          <div id="patientInfo"></div>
+        </div>
+        <div class="card info">
+          <h3>Family Members</h3>
+          <div id="familyCount"></div>
+        </div>
+        <div class="card info">
+          <h3>Today's Medications</h3>
+          <ul id="todayMeds"></ul>
+        </div>
+        <div class="card info">
+          <h3>Memory Activity</h3>
+          <div id="memoryStats"></div>
+        </div>
+
+        <div class="card wide">
+          <h3>AI Simulation</h3>
+          <div id="aiPanel" class="ai-panel">
+            <!-- AI simulated output populated by JS -->
+          </div>
+        </div>
+
+        <div class="card wide">
+          <h3>Recent Activity</h3>
+          <div id="recentActivity" class="activity-list"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

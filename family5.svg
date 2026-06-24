@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="100%" height="100%" fill="#fff"/>
+  <circle cx="200" cy="120" r="70" fill="#f0e7ff" />
+  <text x="200" y="130" font-size="20" text-anchor="middle" fill="#3c2073">Omar</text>
+</svg>
